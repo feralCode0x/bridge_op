@@ -1,0 +1,63 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"title": "MerkleTrie",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"notice": "MerkleTrie is a small library for verifying standard Ethereum Merkle-Patricia trie         inclusion proofs. By default, this library assumes a hexary trie. One can change the         trie radix constant to support other trie radixes.",
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/libraries/trie/MerkleTrie.sol": "MerkleTrie"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/libraries/Bytes.sol": {
+			"keccak256": "0xd444ada5f243f6aff5d4e6d000e8f6ce92c16af1cb15037db776ba7bc5729c1a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3270e10c29154b4754bfe2badcd0edffa039c4345e2b0001342ba3fd8599bdf8",
+				"dweb:/ipfs/QmW3XHiN65oAJbyYcxw5FVcSWb7LjXQuXT2KG99ENYDY9c"
+			]
+		},
+		"contracts/libraries/rlp/RLPReader.sol": {
+			"keccak256": "0xfe9517ad7a25daada524871a21100b8f02087f45b973f9d464438772d876b520",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0719168feee198e1890a3d2d3766d54fdbdfb71981dcacb418634ab124351ee2",
+				"dweb:/ipfs/QmXy2in7TMxAMQpATphtgL6VLvEZ9GUAinWnX27JvGDKnM"
+			]
+		},
+		"contracts/libraries/trie/MerkleTrie.sol": {
+			"keccak256": "0x0dc3dc1d4d8aff9c9208a8746d51ed97b5bbfcd7ff258654ba4521ba67327f67",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3a1f1781b93a2f81536d4174be9b9162b95442585cb83124bb190d2a7001514e",
+				"dweb:/ipfs/QmSx7jhsrYGs4cUuV7waMAsGDVR7i3naUEJase6mRgcqVp"
+			]
+		}
+	},
+	"version": 1
+}

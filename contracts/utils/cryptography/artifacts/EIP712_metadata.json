@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "https://eips.ethereum.org/EIPS/eip-712[EIP 712] is a standard for hashing and signing of typed structured data. The encoding specified in the EIP is very generic, and such a generic implementation in Solidity is not feasible, thus this contract does not implement the encoding itself. Protocols need to implement the type-specific encoding they need in their contracts using a combination of `abi.encode` and `keccak256`. This contract implements the EIP 712 domain separator ({_domainSeparatorV4}) that is used as part of the encoding scheme, and the final step of the encoding to obtain the message digest that is then signed via ECDSA ({_hashTypedDataV4}). The implementation of the domain separator was designed to be as efficient as possible while still properly updating the chain id to protect against replay attacks on an eventual fork of the chain. NOTE: This contract implements the version of the encoding known as \"v4\", as implemented by the JSON RPC method https://docs.metamask.io/guide/signing-data.html[`eth_signTypedDataV4` in MetaMask]. _Available since v3.4._",
+			"kind": "dev",
+			"methods": {
+				"constructor": {
+					"details": "Initializes the domain separator and parameter caches. The meaning of `name` and `version` is specified in https://eips.ethereum.org/EIPS/eip-712#definition-of-domainseparator[EIP 712]: - `name`: the user readable name of the signing domain, i.e. the name of the DApp or the protocol. - `version`: the current major version of the signing domain. NOTE: These parameters cannot be changed except through a xref:learn::upgrading-smart-contracts.adoc[smart contract upgrade]."
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/utils/cryptography/draft-EIP712.sol": "EIP712"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/utils/Strings.sol": {
+			"keccak256": "0x0655bab57eb839e61b5a7c18efce9632d4bb4d1b50327497b56e6a134547a9c4",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://fac559f297eda796d94ae88b3cd941d05c702919d3b4cf9b7baf2e070359c1c4",
+				"dweb:/ipfs/QmPz7QjFnj693YBiRXofcLPGnvucbBKTCPSFsWWQeDh8Gz"
+			]
+		},
+		"contracts/utils/cryptography/ECDSA.sol": {
+			"keccak256": "0xc8415e5ea7f1882d979dc66e6b9ab88624124873a59d9a95346b9ee12cf71773",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://4fa2cf411e0d47edba104f25288d1c5facd96b86a5b21b6aa4c1b7ad9c5fcbc6",
+				"dweb:/ipfs/QmbHFAycvwXnTSJ1GR4VmxiWKbgrWZVyfgyS5naxb8PuLS"
+			]
+		},
+		"contracts/utils/cryptography/draft-EIP712.sol": {
+			"keccak256": "0xd295b27900227561ec2e0411a39b7bc9d75a35e9f8a1ad5bdb1e1222a464261d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0136eaebdeb704090677930fe4d6b7f48682b993ae3b44d14af4b03f592b311e",
+				"dweb:/ipfs/QmSnKyAhPaj4PwKwFsVsXSEvDe4Xg89nwUvDBGgEJqA9Zk"
+			]
+		}
+	},
+	"version": 1
+}

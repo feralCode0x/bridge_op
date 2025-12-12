@@ -1,0 +1,46 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "Standard signed math utilities missing in the Solidity language.",
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/utils/math/SignedMath.sol": "SignedMath"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/utils/math/SignedMath.sol": {
+			"keccak256": "0x85aff42a54e339dec96db2f17ed46d144564ae49c845be5d1afcc1501a733d59",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a9149cf0130228fadab736b0e250abf2ba4018cdebe50255224bb8c649a415ca",
+				"dweb:/ipfs/QmfPVHoyfZJbhF1QZjfYofFj7v1N6KonMSZetGSSjXpN1X"
+			]
+		}
+	},
+	"version": 1
+}

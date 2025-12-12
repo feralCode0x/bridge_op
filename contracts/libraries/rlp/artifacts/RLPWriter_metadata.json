@@ -1,0 +1,48 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"author": "RLPWriter is a library for encoding Solidity types to RLP bytes. Adapted from Bakaoh's         RLPEncode library (https://github.com/bakaoh/solidity-rlp-encode) with minor         modifications to improve legibility.",
+			"custom:attribution": "https://github.com/bakaoh/solidity-rlp-encode",
+			"kind": "dev",
+			"methods": {},
+			"title": "RLPWriter",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/libraries/rlp/RLPWriter.sol": "RLPWriter"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/libraries/rlp/RLPWriter.sol": {
+			"keccak256": "0xf11740ae31f2bba614306066c88e005ed8bd23700eb9e91961b0541ca4174287",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://ebb43c5b405bdedc327f7a7e4d86485966985835aae8fec4920333a055676cab",
+				"dweb:/ipfs/QmXYLheCtkZ2H9yzbd5R2tV9EAckEagoqBD4LmxkS1CNVF"
+			]
+		}
+	},
+	"version": 1
+}

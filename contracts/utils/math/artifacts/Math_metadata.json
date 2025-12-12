@@ -1,0 +1,46 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "Standard math utilities missing in the Solidity language.",
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/utils/math/Math.sol": "Math"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/utils/math/Math.sol": {
+			"keccak256": "0xf9bd8a72b1bdff26b78552199c88dc03d6b800997c5a1924d14a2f36bc78629c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7048b50c2d71317dcee5d3a05cd0322d0e238dafd07d4b08209baab59db90fd6",
+				"dweb:/ipfs/QmRwnsgqiBUmzHDFTF6JzNJ8huC2zEiwxBk4paMcyaXSvF"
+			]
+		}
+	},
+	"version": 1
+}

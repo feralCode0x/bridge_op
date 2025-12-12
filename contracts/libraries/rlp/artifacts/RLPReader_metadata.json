@@ -1,0 +1,48 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"custom:attribution": "https://github.com/hamdiallam/Solidity-RLP",
+			"kind": "dev",
+			"methods": {},
+			"title": "RLPReader",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"notice": "RLPReader is a library for parsing RLP-encoded byte arrays into Solidity types. Adapted         from Solidity-RLP (https://github.com/hamdiallam/Solidity-RLP) by Hamdi Allam with         various tweaks to improve readability.",
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/libraries/rlp/RLPReader.sol": "RLPReader"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/libraries/rlp/RLPReader.sol": {
+			"keccak256": "0xfe9517ad7a25daada524871a21100b8f02087f45b973f9d464438772d876b520",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0719168feee198e1890a3d2d3766d54fdbdfb71981dcacb418634ab124351ee2",
+				"dweb:/ipfs/QmXy2in7TMxAMQpATphtgL6VLvEZ9GUAinWnX27JvGDKnM"
+			]
+		}
+	},
+	"version": 1
+}
