@@ -5,8 +5,8 @@ import {Ownable} from "./access/Ownable.sol";
 import {Ownable2Step} from "./access/Ownable2Step.sol";
 import {ERC20} from "./token/ERC20/ERC20.sol";
 
-/// @title WLD token
-/// @notice Contract for Worldcoin's ERC20 WLD token.
+/// @title MND token
+/// @notice Contract for Mundo ERC20 WLD token.
 /// 
 /// It updates from the previous token contract, which is now deprecated. At
 /// deployment all existing balances are reinstated.
@@ -21,7 +21,7 @@ import {ERC20} from "./token/ERC20/ERC20.sol";
 /// the minter address.
 ///
 /// @author Worldcoin
-contract WLD is ERC20, Ownable2Step {
+contract MND is ERC20, Ownable2Step {
     /////////////////////////////////////////////////////////////////////////
     ///                           PARAMETERS                              ///
     /////////////////////////////////////////////////////////////////////////
